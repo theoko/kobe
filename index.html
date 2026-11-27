@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The work nobody watches: Kobe Bryant's process</title>
+<meta name="description" content="Kobe Bryant's daily loop of practice, film, recovery and mindset, and how to run the same loop in your own day.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0a09'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23f2a43a' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+html,body{background:#0b0a09;color:#f4efe6;margin:0;overflow-x:clip}
+:root{
+  --bg:#0b0a09;--surface:#15130f;--line:rgba(255,236,210,.10);--ink:#f4efe6;--muted:#a39a8c;--accent:#f2a43a;
+  --ease:cubic-bezier(.2,.7,.2,1);--pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+body{font:400 18px/1.6 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.9;margin:0}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.muted{color:var(--muted)}
+
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;
+  padding:18px var(--pad);background:linear-gradient(#0b0a09ee,#0b0a0900)}
+nav .mark{font-family:Anton,sans-serif;letter-spacing:.06em;font-size:18px;text-decoration:none}
+nav .mark span{color:var(--accent)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500}
+nav ul a{text-decoration:none;color:var(--muted);transition:color .2s}
+nav ul a:hover{color:var(--ink)}
+
+.hero{min-height:100svh;display:grid;align-content:end;padding:120px var(--pad) 72px;position:relative;isolation:isolate}
+.hero::after{content:"";position:absolute;z-index:-1;top:-20vh;left:50%;width:120vw;height:90vh;transform:translateX(-50%);
+  background:radial-gradient(ellipse at 50% 0%,rgba(242,164,58,.22),rgba(242,164,58,.05) 40%,transparent 70%)}
+.court{position:absolute;inset:0;overflow:hidden;width:100%;height:100%;z-index:-1;opacity:.5}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:clamp(24px,4vw,48px);flex-wrap:wrap}
+.clock{font-family:Anton,sans-serif;font-size:clamp(28px,3.4vw,44px);letter-spacing:.04em;color:var(--accent);line-height:1}
+.clock small{display:block;font:600 12px/1.4 "Inter Tight",sans-serif;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin-top:8px}
+.counter{text-align:right}
+.counter b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1;font-variant-numeric:tabular-nums}
+.counter small{font:600 12px/1.4 "Inter Tight",sans-serif;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.bar{height:2px;background:var(--line);margin-top:10px;width:clamp(140px,16vw,220px);margin-left:auto}
+.bar i{display:block;height:100%;width:0;background:var(--accent)}
+.hero h1{font-size:clamp(42px,11.5vw,188px)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-foot{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:32px;align-items:end;margin-top:clamp(28px,4vw,48px)}
+.hero-foot p{margin:0;max-width:560px;font-size:clamp(17px,1.5vw,20px);color:#d8d0c3}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 15px "Inter Tight",sans-serif;
+  text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:transform .2s var(--ease),background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,236,210,.3)}
+.btn.primary{background:var(--accent);color:#1a1206;border-color:var(--accent)}
+.btn.primary:hover{background:#ffb553}
+.btn svg{width:16px;height:16px}
+
+section{padding:clamp(88px,12vw,160px) 0;border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:clamp(48px,6vw,80px)}
+.head h2{font-size:clamp(44px,6.4vw,96px)}
+.head p{margin:0;color:var(--muted);max-width:460px}
+
+.pillars{list-style:none;margin:0;padding:0}
+.pillar{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.3fr);gap:32px;padding:40px 0;border-top:1px solid var(--line)}
+.pillar:last-child{border-bottom:1px solid var(--line)}
+.pillar .n{font-family:Anton,sans-serif;font-size:56px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(242,164,58,.7)}
+.pillar h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(28px,3vw,40px);line-height:1;margin:0 0 10px}
+.pillar .tag{margin:0;color:var(--muted);font-size:16px}
+.pillar ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.pillar li{padding-left:22px;position:relative;color:#d8d0c3}
+.pillar li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--accent)}
+.pillar li b{color:var(--ink);font-weight:600}
+
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.move{background:var(--bg);padding:clamp(28px,3.5vw,48px);display:flex;flex-direction:column;gap:14px;transition:background .3s}
+.move:hover{background:var(--surface)}
+.move .k{font:600 12px "Inter Tight";letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+.move h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,3.2vw,44px);line-height:.95;margin:0}
+.move p{margin:0;color:#d8d0c3}
+.move .rule{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.move .rule b{color:var(--ink)}
+
+.tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3vw,40px)}
+.card h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:32px;line-height:1;margin:0 0 6px}
+.timer{font-family:Anton,sans-serif;font-size:clamp(88px,11vw,152px);line-height:1;letter-spacing:.01em;margin:28px 0 8px;font-variant-numeric:tabular-nums}
+.ring{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:24px}
+.ring i{display:block;height:100%;width:0;background:var(--accent);transition:width .5s linear}
+.seg{display:flex;gap:8px;margin:18px 0 0;flex-wrap:wrap}
+.seg button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:600 14px "Inter Tight";cursor:pointer}
+.seg button[aria-pressed="true"]{color:#1a1206;background:var(--ink);border-color:var(--ink)}
+.steps{margin:28px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:10px;color:#d8d0c3;font-size:16px}
+.steps li::before{content:counter(s,decimal-leading-zero);font:600 13px "Inter Tight";color:var(--accent);padding-top:3px}
+label{display:block;font-weight:600;font-size:15px;margin:22px 0 8px}
+label span{color:var(--muted);font-weight:400}
+textarea{width:100%;min-height:72px;resize:vertical;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:400 16px/1.5 "Inter Tight",sans-serif}
+textarea:focus{outline:none;border-color:var(--accent)}
+.row{display:flex;gap:12px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.saved{font-size:14px;color:var(--muted)}
+.log{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:10px;max-height:260px;overflow:auto}
+.log li{border-top:1px solid var(--line);padding-top:10px;font-size:15px;color:#d8d0c3}
+.log li b{display:block;color:var(--accent);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+
+.close h2{font-size:clamp(56px,10vw,160px)}
+.close h2 em{font-style:normal;color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:40px 0 56px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:820px}
+
+.js .rise{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rise.in{opacity:1;transform:none}
+.hero .rise{transition-delay:calc(var(--i,0)*90ms)}
+@media (prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;transition:none}.btn{transition:none}}
+
+@media (max-width:860px){
+  nav ul{display:none}
+  .hero-foot,.head,.tools{grid-template-columns:1fr}
+  .pillar{grid-template-columns:1fr;gap:14px;padding:32px 0}
+  .pillar .n{font-size:40px}
+  .moves{grid-template-columns:1fr}
+  .counter{text-align:left}.bar{margin-left:0}
+  .hero{padding-top:96px}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Primary">
+  <a class="mark" href="#top">THE <span>PROCESS</span></a>
+  <ul>
+    <li><a href="#loop">The loop</a></li>
+    <li><a href="#apply">Apply it</a></li>
+    <li><a href="#tools">Start now</a></li>
+  </ul>
+</nav>
+
+<main id="top">
+  <header class="hero wrap">
+    <svg class="court" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="rgba(255,236,210,.07)" stroke-width="2">
+        <path d="M200 0 V300 A400 400 0 0 0 1000 300 V0"/>
+        <rect x="440" y="0" width="320" height="380"/>
+        <circle cx="600" cy="380" r="120"/>
+        <circle cx="600" cy="80" r="18" stroke="rgba(242,164,58,.35)"/>
+        <line x1="560" y1="40" x2="640" y2="40" stroke="rgba(242,164,58,.35)"/>
+      </g>
+    </svg>
+    <div class="hero-top">
+      <div class="clock rise" style="--i:0"><span id="clock">4:00:00 AM</span><small>The gym before the city wakes</small></div>
+      <div class="counter rise" style="--i:1" aria-hidden="true">
+        <b><span id="makes">0</span> / 800</b>
+        <small>Makes, as you scroll</small>
+        <div class="bar"><i id="makesBar"></i></div>
+      </div>
+    </div>
+    <p class="eyebrow rise" style="--i:2">Kobe Bryant's process</p>
+    <h1 class="display rise" style="--i:3">The work<br>nobody <em>watches.</em></h1>
+    <div class="hero-foot">
+      <p class="rise" style="--i:4">His edge was a loop he ran every day, not one big moment: practice the weak spot, review the film, recover on purpose, repeat. Here is the loop, and a way to run it in your own day starting now.</p>
+      <div class="ctas rise" style="--i:5">
+        <a class="btn primary" href="#tools">Start a block
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn" href="#loop">See the loop</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="loop">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow rise">The loop</p>
+          <h2 class="display rise">Four habits.<br>Every day.</h2>
+        </div>
+        <p class="rise">By most accounts, results were the by-product. The habits were the work: daily reps, honest review, deliberate recovery and a steady mind.</p>
+      </div>
+      <ol class="pillars">
+        <li class="pillar rise">
+          <div class="n">01</div>
+          <div><h3>Train the reps</h3><p class="tag">Volume, aimed at the weak spot.</p></div>
+          <ul>
+            <li><b>Stacked sessions.</b> Early-morning shooting, team practice, conditioning and weights, often in one day. The often-told story is 800 made shots before a team practice.</li>
+            <li><b>Weaknesses first.</b> Off-seasons went to the parts of his game that didn't work yet, not only the parts that did.</li>
+            <li><b>Discomfort as a signal.</b> Fatigue, heat and soreness read as adaptation, not as a reason to stop.</li>
+          </ul>
+        </li>
+        <li class="pillar rise">
+          <div class="n">02</div>
+          <div><h3>Watch the film</h3><p class="tag">Study them. Then study yourself.</p></div>
+          <ul>
+            <li><b>Scouting.</b> Hours of film on opponents' tendencies and footwork.</li>
+            <li><b>Self-review.</b> The same scrutiny on his own mechanics and decisions.</li>
+            <li><b>Short feedback loops.</b> Reviewing sequences at halftime to adjust in the same game, not the next week.</li>
+          </ul>
+        </li>
+        <li class="pillar rise">
+          <div class="n">03</div>
+          <div><h3>Recover on purpose</h3><p class="tag">Durability is a routine too.</p></div>
+          <ul>
+            <li><b>All-day body care.</b> Late in his career, ESPN described an all-day schedule of ice baths, massage, soft-tissue work and other treatments to keep him on the floor.</li>
+            <li><b>A timed pregame.</b> The same sequence of mobility, soft-tissue work and activation before every game.</li>
+          </ul>
+        </li>
+        <li class="pillar rise">
+          <div class="n">04</div>
+          <div><h3>Hold the mind</h3><p class="tag">Process over outcome.</p></div>
+          <ul>
+            <li><b>Control the controllable.</b> Daily actions, judged the same after a win or a loss.</li>
+            <li><b>Visualize and reset.</b> Visualization and meditation, paired with strict accountability.</li>
+            <li><b>It transfers.</b> After basketball he ran the same research and iteration on storytelling, media and business.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow rise">Apply it today</p>
+          <h2 class="display rise">Your day is<br>the practice.</h2>
+        </div>
+        <p class="rise">Treat the day as a closed loop: pick one weakness, make it easy to start, review the tape honestly and protect your energy.</p>
+      </div>
+      <div class="moves">
+        <article class="move rise">
+          <span class="k">Move 01 · Start</span>
+          <h3>Shrink the 4 AM workout</h3>
+          <p>The early hours were about winning the fight with resistance before distractions arrived. Willpower rarely wins that fight. A smaller start does.</p>
+          <p class="rule"><b>The First 15.</b> Fifteen minutes on your hardest, highest-leverage task before messages, markets or feeds. Messy reps count: practice is not performance.</p>
+        </article>
+        <article class="move rise">
+          <span class="k">Move 02 · Isolate</span>
+          <h3>Fix one mechanic</h3>
+          <p>Don't try to get better at everything. Find the one habit where a 10% gain unlocks the most downstream, and drill only that.</p>
+          <p class="rule"><b>A daily drill.</b> 30 to 45 minutes, the same skill, every day. Track whether you did the reps, not whether it's working yet.</p>
+        </article>
+        <article class="move rise">
+          <span class="k">Move 03 · Review</span>
+          <h3>Watch your own tape</h3>
+          <p>Most people stay stuck because they never review their day. Separate the emotion from the execution.</p>
+          <p class="rule"><b>Five minutes at night.</b> What worked? Where did I stall, and what set it off? What's the one adjustment for tomorrow? Treat setbacks as a scouting report, not a verdict.</p>
+        </article>
+        <article class="move rise">
+          <span class="k">Move 04 · Recover</span>
+          <h3>Schedule the reset</h3>
+          <p>High output collapses without recovery. Put it on the calendar like a workout, not wherever it fits.</p>
+          <p class="rule"><b>A hard shutdown</b> at night: screens and analysis off. <b>A 15–20 minute midday block</b> with no inputs: walk, stretch or sit.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="eyebrow rise">Start now</p>
+          <h2 class="display rise">One block.<br>Then the film.</h2>
+        </div>
+        <p class="rise">Both tools run in this page. Your notes stay in this browser and are never sent anywhere.</p>
+      </div>
+      <div class="tools">
+        <div class="card rise" aria-labelledby="t-h">
+          <h3 id="t-h">The block</h3>
+          <p class="muted" style="margin:0">Phone in another room. One narrow target.</p>
+          <div class="seg" role="group" aria-label="Block length">
+            <button type="button" data-min="15" aria-pressed="false">First 15</button>
+            <button type="button" data-min="25" aria-pressed="true">25 min</button>
+            <button type="button" data-min="45" aria-pressed="false">Drill 45</button>
+          </div>
+          <div class="timer" id="timer" role="timer" aria-live="off">25:00</div>
+          <div class="ring" aria-hidden="true"><i id="ring"></i></div>
+          <div class="row">
+            <button class="btn primary" type="button" id="go">Start</button>
+            <button class="btn" type="button" id="reset">Reset</button>
+            <span class="saved" id="tstatus" aria-live="polite"></span>
+          </div>
+          <ol class="steps">
+            <li>Pick one target for the next two hours: one narrow problem or task.</li>
+            <li>Run one clean block with the timer above.</li>
+            <li>Write one line on what went well and what you'll adjust next.</li>
+          </ol>
+        </div>
+        <form class="card rise" id="audit" aria-labelledby="a-h">
+          <h3 id="a-h">Game film</h3>
+          <p class="muted" style="margin:0">Tonight's five-minute review, <span id="today"></span>.</p>
+          <label for="q1">What worked today? <span>Where you executed cleanly.</span></label>
+          <textarea id="q1" name="q1"></textarea>
+          <label for="q2">Where did I stall? <span>The exact trigger, no judgment.</span></label>
+          <textarea id="q2" name="q2"></textarea>
+          <label for="q3">One adjustment for tomorrow.</label>
+          <textarea id="q3" name="q3"></textarea>
+          <div class="row">
+            <button class="btn primary" type="submit">Save tonight's film</button>
+            <span class="saved" id="astatus" aria-live="polite"></span>
+          </div>
+          <ul class="log" id="log" aria-label="Past reviews"></ul>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap">
+      <p class="eyebrow rise">Tomorrow</p>
+      <h2 class="display rise">Same loop.<br><em>Better reps.</em></h2>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>An independent study page, not affiliated with Kobe Bryant's estate, the NBA or any team. Training and recovery details are as reported, and some (such as the 800-shot morning) are retold stories rather than records.</p>
+    <p>Background: "Kobe Bryant's 'all-day process'", ESPN, December 2015 (also carried by ABC News).</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+  document.querySelectorAll('.rise').forEach(el => reduce ? el.classList.add('in') : io.observe(el));
+
+  // 4 AM clock: starts at 4:00:00 and runs in real seconds from page load
+  const clock = document.getElementById('clock'), t0 = Date.now();
+  setInterval(() => {
+    const s = Math.floor((Date.now() - t0) / 1000), m = Math.floor(s / 60) % 60, h = 4 + Math.floor(s / 3600);
+    clock.textContent = `${h}:${String(m).padStart(2,'0')}:${String(s % 60).padStart(2,'0')} AM`;
+  }, 1000);
+
+  const makes = document.getElementById('makes'), bar = document.getElementById('makesBar');
+  const onScroll = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? Math.min(1, scrollY / max) : 0;
+    makes.textContent = Math.round(p * 800);
+    bar.style.width = (p * 100) + '%';
+  };
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  const tEl = document.getElementById('timer'), ring = document.getElementById('ring'), go = document.getElementById('go'), st = document.getElementById('tstatus');
+  let total = 25 * 60, left = total, end = 0, iv = 0;
+  const fmt = n => `${String(Math.floor(n / 60)).padStart(2,'0')}:${String(n % 60).padStart(2,'0')}`;
+  const draw = () => { tEl.textContent = fmt(left); ring.style.width = ((total - left) / total * 100) + '%'; };
+  const stop = () => { clearInterval(iv); iv = 0; go.textContent = left ? 'Resume' : 'Start'; };
+  const step = () => {
+    left = Math.max(0, Math.round((end - Date.now()) / 1000)); draw();
+    if (!left) { stop(); st.textContent = 'Block done. Write your one line.'; document.title = 'Block done · The process'; }
+  };
+  go.onclick = () => {
+    if (iv) { stop(); return; }
+    if (!left) left = total;
+    end = Date.now() + left * 1000; iv = setInterval(step, 250); go.textContent = 'Pause'; st.textContent = '';
+  };
+  document.getElementById('reset').onclick = () => { stop(); left = total; go.textContent = 'Start'; st.textContent = ''; draw(); };
+  document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    stop(); total = left = +b.dataset.min * 60; go.textContent = 'Start'; draw();
+  });
+  draw();
+
+  // game film audit: stored only in this browser's localStorage
+  const KEY = 'process.film.v1', form = document.getElementById('audit'), log = document.getElementById('log'), as = document.getElementById('astatus');
+  const now = new Date();
+  const iso = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+  document.getElementById('today').textContent = now.toLocaleDateString(undefined, {weekday: 'long', month: 'short', day: 'numeric'});
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
+  const render = () => {
+    const all = load(); log.replaceChildren();
+    Object.keys(all).sort().reverse().slice(0, 7).forEach(k => {
+      const li = document.createElement('li'), b = document.createElement('b');
+      b.textContent = k; li.append(b, document.createTextNode(all[k].q3 ? 'Adjust: ' + all[k].q3 : (all[k].q1 || '')));
+      log.append(li);
+    });
+    if (all[iso]) ['q1','q2','q3'].forEach(q => form[q].value = all[iso][q] || '');
+  };
+  form.onsubmit = e => {
+    e.preventDefault();
+    const all = load(); all[iso] = {q1: form.q1.value.trim(), q2: form.q2.value.trim(), q3: form.q3.value.trim()};
+    try { localStorage.setItem(KEY, JSON.stringify(all)); as.textContent = 'Saved in this browser.'; }
+    catch { as.textContent = 'Could not save: browser storage is off.'; }
+    render();
+  };
+  render();
+})();
+</script>
+</body>
+</html>
